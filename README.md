@@ -20,6 +20,7 @@ python scripts/detect_cars.py --video-in input_video.mp4 --video-out output_vide
 python scripts/detect_cars.py --model yolov8s.pt --max-frames 0
 ```
 
-:::tip[File Locations]
-Input videos go in `raw_footages/`, results land in `tracked_footages/`, and models live in `models/`.
-:::
+> **File Locations**
+> * Input videos go in `raw_footages/`
+> * Results land in `tracked_footages/`
+> * Models live in `models/`
